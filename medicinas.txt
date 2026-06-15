@@ -1,0 +1,10 @@
+Ibuprofeno;Bayer;50;0.15
+Amoxicilina;Genfar;20;0.45
+Loratadina;MK;30;0.25
+Paracetamol;Genfar;100;0.10
+Aspirina;Bayer;40;0.20
+Omeprazol;La Santé;15;0.35
+Metformina;MK;60;0.50
+Azitromicina;Genfar;10;1.20
+Cetirizina;La Santé;25;0.30
+Naproxeno;Bayer;40;0.40
